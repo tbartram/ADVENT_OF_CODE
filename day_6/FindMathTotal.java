@@ -33,6 +33,8 @@ public class FindMathTotal {
 
         }
 
+        scanner.close();
+
         System.out.println("All lines read.");
 
         Boolean newGroup = true;
