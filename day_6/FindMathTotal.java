@@ -9,7 +9,7 @@ public class FindMathTotal {
     public static void main(String[] args) throws FileNotFoundException {
 
         File inputFile = new File("day_6/input.txt");
-        // findMathTotalWrong(inputFile);
+        findMathTotalWrong(inputFile);
         findMathTotalRight(inputFile);
 
     }
